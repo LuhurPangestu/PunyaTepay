@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="description" content="Informasi, foto, harga, dan fasilitas Kamar Superior Homestay Setiabudi Bandung." />
+  <title>Kamar Superior | Homestay Setiabudi</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap" rel="stylesheet" />
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+  <!-- My Style -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav class="navbar" aria-label="Navigasi utama">
+    <a href="index.html" class="navbar-logo">Homestay<span>setiabudi</span></a>
+    <div class="navbar-nav" id="primary-navigation">
+      <a href="index.html">Beranda</a>
+      <a href="index.html#menu">Semua Kamar</a>
+      <a href="index.html#contact">Kontak</a>
+    </div>
+    <div class="navbar-extra">
+      <a href="https://wa.me/6285717252778" aria-label="Hubungi melalui WhatsApp"><i data-feather="phone"></i></a>
+      <a href="#" id="hamburger-menu" aria-label="Buka menu navigasi" aria-controls="primary-navigation" aria-expanded="false"><i data-feather="menu"></i></a>
+    </div>
+  </nav>
+
+  <main class="room-detail">
+    <a class="room-back" href="index.html#menu"><i data-feather="arrow-left"></i> Kembali ke semua kamar</a>
+    <header class="room-detail-heading">
+      <p class="eyebrow">PILIHAN KAMAR HOMESTAY SETIABUDI</p>
+      <h1>Kamar Superior</h1>
+      <p>Lihat foto, kapasitas, dan fasilitas kamar sebelum memesan.</p>
+    </header>
+    <div class="room-detail-layout">
+      <div class="room-gallery" data-room="Superior" aria-label="Foto Kamar Superior">
+        <button class="gallery-photo room-photo-button" type="button" aria-label="Perbesar foto Kamar Superior">
+          <img src="img/room/superior1.jpg" alt="Kamar Superior" />
+          <span class="photo-hint"><i data-feather="maximize-2"></i> Perbesar foto</span>
+        </button>
+        <button class="gallery-photo room-photo-button" type="button" aria-label="Perbesar sudut lain Kamar Superior">
+          <img src="img/room/superior2.jpg" alt="Sudut lain Kamar Superior" loading="lazy" />
+          <span class="photo-hint"><i data-feather="maximize-2"></i> Perbesar foto</span>
+        </button>
+      </div>
+      <aside class="room-detail-info">
+        <span class="room-tag">Kapasitas 2–3 orang</span>
+        <p class="room-card-price">Rp.300.000 / Malam</p>
+        <h2>Fasilitas kamar</h2>
+        <ul class="room-amenities">
+          <li>Kamar mandi pribadi</li><li>AC dan Wi-Fi</li>
+          <li>Ruang tamu bersama</li><li>Ruang makan bersama</li><li>Tempat parkir</li>
+        </ul>
+        <a class="btn btn-book" href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Superior." target="_blank" rel="noopener noreferrer"><i data-feather="message-circle"></i> Tanya kamar ini</a>
+      </aside>
+    </div>
+  </main>
+  <dialog class="image-dialog" id="imageDialog" aria-label="Pratinjau foto kamar">
+    <button type="button" class="dialog-close" aria-label="Tutup foto"><i data-feather="x"></i></button>
+    <img id="dialogImage" src="" alt="" />
+    <p id="dialogCaption"></p>
+  </dialog>
+  <footer><p>Homestay Setiabudi · Bandung</p></footer>
+
+  <!-- Feather Icons & Javascript -->
+  <script>feather.replace();</script>
+  <script src="js/script.js"></script>
+</body>
+</html>

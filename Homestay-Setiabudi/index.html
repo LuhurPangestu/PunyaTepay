@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Homestay Setiabudi</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    <!-- My Style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Homestay<span>setiabudi</span></a>
+      <div class="navbar-nav" id="primary-navigation">
+        <a href="#home">Beranda</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Kamar</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="https://wa.me/6285717252778" id="phone" aria-label="Hubungi Homestay melalui WhatsApp">
+          <i data-feather="phone"></i>
+        </a>
+        <a href="#" id="hamburger-menu" aria-label="Buka menu navigasi" aria-controls="primary-navigation" aria-expanded="false">
+          <i data-feather="menu"></i>
+        </a>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- Hero Section start -->
+    <section class="hero" id="home">
+      <main class="content">
+        <p class="eyebrow">HOMESTAY SYARIAH • SETIABUDI, BANDUNG</p>
+        <h1>Disetiap Cerita <span>Kami Menjadi Bagian dari Kenyamanannya</span></h1>
+        <p>
+          Mencoba pengalaman menginap yang nyaman dan autentik layaknya di rumah
+          sendiri.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/6285717252778?text=Halo%2C%20apakah%20kamar%20masih%20tersedia%3F"
+            class="cta"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Tanya ketersediaan <i data-feather="arrow-up-right"></i
+          ></a>
+          <a href="#menu" class="hero-link">Jelajahi kamar</a>
+        </div>
+        <div class="hero-note">
+          <i data-feather="map-pin"></i>
+          <span>Lokasi strategis dekat wisata dan kuliner Bandung</span>
+        </div>
+      </main>
+    </section>
+    <!-- Hero Section end -->
+
+    <section class="highlights" aria-label="Keunggulan homestay">
+      <article class="highlight">
+        <span class="highlight-icon"><i data-feather="home"></i></span>
+        <div><strong>8 pilihan kamar</strong><span>Untuk pasangan hingga keluarga</span></div>
+      </article>
+      <article class="highlight">
+        <span class="highlight-icon"><i data-feather="coffee"></i></span>
+        <div><strong>Area bersama</strong><span>Dapur dan ruang santai</span></div>
+      </article>
+      <article class="highlight">
+        <span class="highlight-icon"><i data-feather="message-circle"></i></span>
+        <div><strong>Pesan langsung</strong><span>Hubungi kami lewat WhatsApp</span></div>
+      </article>
+    </section>
+
+    <!-- About Section start -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Kami</h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="img/rt-bg.jpeg" alt="tentang kami" />
+        </div>
+        <div class="content">
+          <h3>Mengapa memilih homestay kami</h3>
+          <p>
+            Karena kami terletak di lokasi strategis yang mudah diakses ke
+            berbagai tempat wisata dan kuliner seperti tempat wisata "The Great
+            Asia Africa" dan "Tangkuban Perahu", juga tempat kuliner seperti
+            "Gubuk Makan Mang Ekin", "Lereng Anteng" dan masih banyak yang
+            lainnya.
+          </p>
+          <p>
+            Lebih dari sekadar tempat menginap, homestay kami adalah rumah kedua
+            Anda di Bandung. Homestay kami memiliki tiga lantai, lantai pertama
+            memiliki 2 kamar besar dan fasilitas ruang makan dan dapur bersama,
+            lantai kedua memiliki 3 kamar dengan fasilitas mushala dan ruang
+            santai, lantai ketiga memiliki 3 kamar yang setiap kamarnya bisa
+            untuk 6 orang atau lebih dengan fasilitas ruang santai.
+          </p>
+          <p>
+            Buatlah kenangan indah di homestay kami. Pesan sekarang dan rasakan
+            sendiri keunggulan homestay kami!
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section end -->
+
+    <!-- Menu Section start -->
+    <section id="menu" class="menu">
+      <h2><span>Kamar</span> Kami</h2>
+      <p class="menu-intro">
+        Kamar Kami memiliki desain yang modern dan minimalis. Dilengkapi dengan
+        tempat tidur yang nyaman, TV, dan Wi-Fi gratis.
+      </p>
+      <div class="room-tools">
+        <label class="room-search">
+          <i data-feather="search"></i>
+          <input
+            id="roomSearch"
+            type="search"
+            placeholder="Cari nama kamar..."
+            aria-label="Cari nama kamar"
+          />
+        </label>
+        <div class="room-filters" role="group" aria-label="Filter kapasitas kamar">
+          <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">Semua kamar</button>
+          <button type="button" class="filter-chip" data-filter="small" aria-pressed="false">2–3 orang</button>
+          <button type="button" class="filter-chip" data-filter="group" aria-pressed="false">Keluarga 6+</button>
+        </div>
+        <p id="roomCount" class="room-count" aria-live="polite">Menampilkan 8 kamar</p>
+      </div>
+      <div class="row">
+        <article class="room-card" data-room="Deluxe" data-category="small">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Deluxe">
+            <img src="img/room/duluxe.jpeg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">2–3 orang</span>
+          <h3 class="room-card-title">Kamar Deluxe</h3>
+          <p class="room-card-price">Rp.300.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 2–3 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-duluxe.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Deluxe." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+        <article class="room-card" data-room="Superior" data-category="small">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Superior">
+            <img src="img/room/superior1.jpg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">2–3 orang</span>
+          <h3 class="room-card-title">Kamar Superior</h3>
+          <p class="room-card-price">Rp.300.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 2–3 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-superior.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Superior." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+        <article class="room-card" data-room="Melati" data-category="small">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Melati">
+            <img src="img/room/melati.jpeg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">2 orang</span>
+          <h3 class="room-card-title">Kamar Melati</h3>
+          <p class="room-card-price">Rp.200.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 2 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-melati.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Melati." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+        <article class="room-card" data-room="Anggrek" data-category="small">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Anggrek">
+            <img src="img/room/anggrek.jpeg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">2 orang</span>
+          <h3 class="room-card-title">Kamar Anggrek</h3>
+          <p class="room-card-price">Rp.250.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 2 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-anggrek.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Anggrek." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+        <article class="room-card" data-room="Lavender" data-category="small">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Lavender">
+            <img src="img/room/lavender.jpeg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">2–3 orang</span>
+          <h3 class="room-card-title">Kamar Lavender</h3>
+          <p class="room-card-price">Rp.250.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 2–3 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-lavender.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Lavender." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+        <article class="room-card" data-room="Alpukat" data-category="group">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Alpukat">
+            <img src="img/room/alpukat.jpg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">6–8 orang</span>
+          <h3 class="room-card-title">Kamar Alpukat</h3>
+          <p class="room-card-price">Rp.1.500.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 6–8 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-alpukat.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Alpukat." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+        <article class="room-card" data-room="Jeruk" data-category="group">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Jeruk">
+            <img src="img/room/jeruk.jpeg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">6 orang</span>
+          <h3 class="room-card-title">Kamar Jeruk</h3>
+          <p class="room-card-price">Rp.1.000.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 6 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-jeruk.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Jeruk." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+        <article class="room-card" data-room="Anggur" data-category="group">
+          <button type="button" class="room-photo-button" aria-label="Perbesar foto Kamar Anggur">
+            <img src="img/room/anggur.jpg" alt="" class="room-card-img" loading="lazy" />
+            <span class="photo-hint"><i data-feather="maximize-2"></i> Lihat foto</span>
+          </button>
+          <div class="room-card-content">
+          <span class="room-tag">6–8 orang</span>
+          <h3 class="room-card-title">Kamar Anggur</h3>
+          <p class="room-card-price">Rp.1.500.000 / Malam</p>
+          <p class="room-capacity">Kapasitas 6–8 orang</p>
+          <div class="room-card-actions">
+            <a href="kamar-anggur.html" class="btn btn-outline">Detail kamar</a>
+            <a href="https://wa.me/6285717252778?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20Kamar%20Anggur." class="btn btn-book" target="_blank" rel="noopener noreferrer">Pesan <i data-feather="arrow-up-right"></i></a>
+          </div>
+          </div>
+        </article>
+      </div>
+      <div id="roomEmpty" class="room-empty" hidden>
+        <i data-feather="search"></i>
+        <p>Kamar tidak ditemukan. Coba kata kunci atau filter lain.</p>
+      </div>
+    </section>
+    <!-- Menu Section end -->
+
+    <!-- Contact Section start -->
+    <section id="contact" class="contact">
+      <h2><span>Kontak</span> Kami</h2>
+      <p>
+        Jangan ragu untuk menghubungi kami atau isi formulir kontak di website.
+        Tim kami selalu siap menjawab pertanyaan dan membantu Anda merencanakan
+        perjalanan Anda.
+      </p>
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.3873586599966!2d107.59729590961693!3d-6.844079993125563!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e1350f09bee3%3A0x8a4ea50b651c5a39!2sHomestay%20syariah%20setiabudi%20Bandung!5e0!3m2!1sen!2sid!4v1717211636913!5m2!1sen!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map"
+        ></iframe>
+        <form id="formPesan">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" id="nama" placeholder="nama" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="email" id="email" placeholder="email" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input
+              type="tel"
+              id="nomor_hp"
+              inputmode="numeric"
+              placeholder="0857645123123"
+              maxlength="13"
+              required
+            />
+          </div>
+          <button type="submit" class="btn">kirim pesan</button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact Section end -->
+
+    <footer>
+      <div class="coment">
+        <p>Homestay Setiabudi · Bandung</p>
+      </div>
+    </footer>
+
+    <dialog class="image-dialog" id="imageDialog" aria-label="Pratinjau foto kamar">
+      <button type="button" class="dialog-close" aria-label="Tutup foto">
+        <i data-feather="x"></i>
+      </button>
+      <img id="dialogImage" src="" alt="" />
+      <p id="dialogCaption"></p>
+    </dialog>
+
+    <!-- Feather Icons & My Javascript -->
+    <script>
+      feather.replace();
+    </script>
+    <script src="js/script.js"></script>
+    <script>
+      document
+        .getElementById("nomor_hp")
+        .addEventListener("input", function () {
+          let hanyaAngka = this.value.replace(/[^0-9]/g, "");
+          if (hanyaAngka.length > 13) {
+            hanyaAngka = hanyaAngka.slice(0, 13);
+          }
+          this.value = hanyaAngka;
+        });
+
+      document
+        .getElementById("formPesan")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const nama = document.getElementById("nama").value.trim();
+          const email = document.getElementById("email").value.trim();
+          const nomorHp = document.getElementById("nomor_hp").value.trim();
+
+          const regexEmail = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
+          if (!regexEmail.test(email)) {
+            alert("Email harus menggunakan @gmail.com");
+            return;
+          }
+
+          const regexHp = /^[0-9]{8,13}$/;
+          if (!regexHp.test(nomorHp)) {
+            alert(
+              "Nomor HP harus berupa angka, minimal 8 dan maksimal 13 digit",
+            );
+            return;
+          }
+
+          kirimPesan(nama, email, nomorHp);
+        });
+
+      function kirimPesan(nama, email, nomorHp) {
+        const pesan = `Halo, saya ${nama}. Email saya ${email}. Nomor HP saya ${nomorHp}.`;
+        const link = `https://wa.me/6285717252778?text=${encodeURIComponent(pesan)}`;
+        window.open(link, "_blank");
+      }
+    </script>
+  </body>
+</html>
